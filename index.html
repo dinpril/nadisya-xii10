@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadisya Fadhia Syamsudin | Portofolio Seni Tari & Desain</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .pastel-gradient {
+            background: linear-gradient(135deg, #fdfcf0 0%, #fff5f7 50%, #f0fff4 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdfcf0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ffdce5;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="pastel-gradient text-slate-800 overflow-x-hidden">
+
+    <!-- Ornamen Latar Belakang -->
+    <div class="fixed inset-0 pointer-events-none z-0">
+        <div class="absolute top-20 left-10 text-4xl opacity-20 animate-float">🌸</div>
+        <div class="absolute top-1/2 right-10 text-4xl opacity-20 animate-float" style="animation-delay: 2s">🍃</div>
+        <div class="absolute bottom-20 left-1/4 text-4xl opacity-20 animate-float" style="animation-delay: 4s">✨</div>
+    </div>
+
+    <!-- Header / Navigasi -->
+    <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-6">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-pink-300 to-green-300 rounded-full flex items-center justify-center text-white font-bold shadow-md">N</div>
+                <span class="font-bold text-lg tracking-tight hidden sm:block">Nadisya Fadhia</span>
+            </div>
+            <nav class="glass-card px-2 py-1.5 rounded-full shadow-lg">
+                <ul class="flex gap-1 md:gap-4">
+                    <li><a href="#home" class="px-4 py-2 rounded-full text-sm font-semibold hover:bg-pink-50 transition-all block">Home</a></li>
+                    <li><a href="#about" class="px-4 py-2 rounded-full text-sm font-semibold hover:bg-pink-50 transition-all block">About</a></li>
+                    <li><a href="#portfolio" class="px-4 py-2 rounded-full text-sm font-semibold hover:bg-pink-50 transition-all block">Portfolio</a></li>
+                    <li><a href="#contact" class="px-4 py-2 rounded-full text-sm font-semibold hover:bg-pink-50 transition-all block">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 px-6 relative z-10">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 text-center md:text-left">
+                <span class="inline-block px-4 py-1 rounded-full bg-pink-100 text-pink-600 text-xs font-bold uppercase tracking-widest mb-6">Seni Tari & Desain</span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight text-slate-900">
+                    Nadisya <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-green-500">Fadhia</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 italic">"Be like a star, beautiful to look at but impossible to catch." ⭐✨</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#portfolio" class="px-8 py-4 bg-slate-900 text-white rounded-full font-bold shadow-xl hover:-translate-y-1 transition-all">Lihat Karya</a>
+                    <a href="#ai-section" class="px-8 py-4 bg-white border-2 border-green-100 text-slate-800 rounded-full font-bold shadow-sm hover:bg-green-50 transition-all flex items-center gap-2">
+                        <i class="fas fa-sparkles text-green-500"></i> AI Consultant
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-pink-200 rounded-[3rem] rotate-6 blur-2xl opacity-30 animate-pulse"></div>
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-[3rem] overflow-hidden border-8 border-white shadow-2xl transition-transform duration-500 hover:rotate-0 rotate-2">
+                        <!-- Profile Image -->
+                        <img src="https://lh3.googleusercontent.com/d/1N0nj61K-wXsNZcIUfmVvSASTloq371Dk" alt="Nadisya Fadhia Syamsudin" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Culture Consultant ✨ -->
+    <section id="ai-section" class="py-24 px-6 relative z-10">
+        <div class="container mx-auto">
+            <div class="max-w-4xl mx-auto glass-card rounded-[3rem] p-8 md:p-12 shadow-2xl">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 bg-pink-100 rounded-2xl flex items-center justify-center text-pink-500">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold">AI Culture & Art Consultant ✨</h2>
+                        <p class="text-sm text-slate-500">Tanyakan filosofi tari atau minta ide kreatif pada AI.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="relative">
+                        <input type="text" id="aiInput" placeholder="Contoh: Apa filosofi gerakan tari Jaipong?..." class="w-full px-6 py-4 rounded-2xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-pink-200 transition-all bg-white/50">
+                        <button onclick="askAI()" id="aiBtn" class="absolute right-2 top-2 px-6 py-2 bg-pink-400 text-white rounded-xl font-bold hover:bg-pink-500 transition-all">
+                            Tanya
+                        </button>
+                    </div>
+                    <div id="aiResponseBox" class="hidden p-6 rounded-2xl bg-white/80 border border-pink-100 italic text-slate-700 animate-fade-in text-sm md:text-base">
+                        <!-- AI Response will appear here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 bg-white relative z-10">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold mb-4">Tentang Saya 🌸</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-pink-300 to-green-300 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="space-y-8 fade-in">
+                    <div class="p-8 rounded-[2rem] bg-pink-50/50 border border-pink-100">
+                        <h3 class="text-xl font-bold mb-4 text-pink-600 flex items-center gap-2">
+                            <i class="fas fa-user-heart"></i> Profil Saya
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed text-justify">
+                            Saya merupakan siswa SMAN 1 Subang yang memiliki ketertarikan besar terhadap seni tari. Bagi saya, seni tari bukan sekadar kegiatan ekstrakurikuler, melainkan ruang untuk mengekspresikan perasaan, gagasan, dan nilai budaya yang saya pelajari.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-[2rem] bg-green-50/50 border border-green-100">
+                        <h3 class="text-xl font-bold mb-4 text-green-600 flex items-center gap-2">
+                            <i class="fas fa-star"></i> Minat & Tujuan
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Minat saya terhadap Tari Jaipong mendorong saya untuk melanjutkan pendidikan di bidang seni tari agar dapat mengembangkan kemampuan serta memperdalam pemahaman nilai budaya tradisional. 💃🌿
+                        </p>
+                    </div>
+                </div>
+
+                <div class="space-y-8 fade-in">
+                    <h3 class="text-2xl font-bold mb-6">Riwayat Pendidikan 🎓</h3>
+                    <div class="space-y-6 border-l-2 border-pink-100 pl-8 ml-4">
+                        <div class="relative">
+                            <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-white border-4 border-pink-300"></div>
+                            <h4 class="font-bold">SMAN 1 Subang</h4>
+                            <p class="text-sm text-slate-500">Sekarang - Aktif SAKAS & DA</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-white border-4 border-pink-300"></div>
+                            <h4 class="font-bold">SMPN 2 Kalijati</h4>
+                            <p class="text-sm text-slate-500">Lulus - Juara 1 FLS2N Seni Tari</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-white border-4 border-pink-300"></div>
+                            <h4 class="font-bold">SDN Sudimampir</h4>
+                            <p class="text-sm text-slate-500">Awal perjalanan mencintai seni</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 px-6 relative z-10">
+        <div class="container mx-auto">
+            <div class="text-center mb-20 fade-in">
+                <h2 class="text-4xl font-bold mb-4 text-slate-900">Karya & Proyek 🌈</h2>
+                <p class="text-slate-500">Dedikasi dalam gerak dan estetika visual.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <!-- Item 1: Tari -->
+                <div class="group fade-in">
+                    <div class="rounded-[3rem] overflow-hidden shadow-xl bg-white border border-slate-100 transition-all hover:shadow-2xl hover:-translate-y-2">
+                        <div class="aspect-[4/5] overflow-hidden relative">
+                            <img src="https://lh3.googleusercontent.com/d/1N2Ndv9VO_UczNtaqBRkQuJjpIHtH5znH" alt="Tari Jaipong" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                            <div class="absolute top-6 left-6 px-4 py-2 bg-white/90 rounded-full text-xs font-bold uppercase tracking-widest text-green-600 backdrop-blur shadow-sm">
+                                Seni Tari 💃
+                            </div>
+                        </div>
+                        <div class="p-10">
+                            <h3 class="text-2xl font-bold mb-4">Tari Jaipong 💃🌺</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Tari tradisional khas Jawa Barat yang dinamis dan enerjik. Memadukan gerak tari rakyat dan pencak silat sebagai cerminan budaya Sunda.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-slate-100 rounded-full text-[10px] font-bold uppercase text-slate-500">Tradisional</span>
+                                <span class="px-3 py-1 bg-slate-100 rounded-full text-[10px] font-bold uppercase text-slate-500">Kultur</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Moodboard -->
+                <div class="group fade-in">
+                    <div class="rounded-[3rem] overflow-hidden shadow-xl bg-white border border-slate-100 transition-all hover:shadow-2xl hover:-translate-y-2">
+                        <div class="aspect-[4/5] overflow-hidden relative">
+                            <img src="https://lh3.googleusercontent.com/d/1NGN88ws5kfYJg_Hvd395Kkv2_kzzJlBq" alt="Moodboard Deco" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                            <div class="absolute top-6 left-6 px-4 py-2 bg-white/90 rounded-full text-xs font-bold uppercase tracking-widest text-pink-500 backdrop-blur shadow-sm">
+                                Desain Grafis 🎨
+                            </div>
+                        </div>
+                        <div class="p-10">
+                            <h3 class="text-2xl font-bold mb-4">Moodboard Deco 🎨✨</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Kumpulan visual dan ide bertema estetik untuk menggambarkan suasana. Perpaduan tekstur dan palet warna yang harmonis.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-slate-100 rounded-full text-[10px] font-bold uppercase text-slate-500">Estetika</span>
+                                <span class="px-3 py-1 bg-slate-100 rounded-full text-[10px] font-bold uppercase text-slate-500">Visual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 relative z-10">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl font-bold mb-12">Mari Terhubung! 💌</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <a href="mailto:nadisya710@gmail.com" class="glass-card p-10 rounded-[2.5rem] hover:bg-white transition-all shadow-sm">
+                    <i class="fas fa-envelope text-pink-400 text-3xl mb-4"></i>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Email</span>
+                    <p class="text-sm font-semibold">nadisya710@gmail.com</p>
+                </a>
+                <a href="https://wa.me/083869219938" class="glass-card p-10 rounded-[2.5rem] hover:bg-white transition-all shadow-sm">
+                    <i class="fab fa-whatsapp text-green-400 text-3xl mb-4"></i>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">WhatsApp</span>
+                    <p class="text-sm font-semibold">0838-6921-9938</p>
+                </a>
+                <a href="https://instagram.com/_nad1sy4" target="_blank" class="glass-card p-10 rounded-[2.5rem] hover:bg-white transition-all shadow-sm">
+                    <i class="fab fa-instagram text-purple-400 text-3xl mb-4"></i>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Instagram</span>
+                    <p class="text-sm font-semibold">@_nad1sy4</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-slate-100">
+        <div class="container mx-auto text-center">
+            <p class="text-slate-400 text-sm">© 2026 Nadisya Fadhia Syamsudin 🎀</p>
+            <p class="text-[10px] text-slate-300 mt-2 uppercase tracking-[0.2em]">Seni Tari • Desain • Budaya Sunda</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/80', 'backdrop-blur-md', 'shadow-sm', 'py-3');
+                navbar.classList.remove('py-6');
+            } else {
+                navbar.classList.remove('bg-white/80', 'backdrop-blur-md', 'shadow-sm', 'py-3');
+                navbar.classList.add('py-6');
+            }
+        });
+
+        // Gemini AI Integration
+        async function askAI() {
+            const promptInput = document.getElementById('aiInput');
+            const responseBox = document.getElementById('aiResponseBox');
+            const btn = document.getElementById('aiBtn');
+            const query = promptInput.value;
+
+            if (!query) return;
+
+            const apiKey = ""; // Diset otomatis di environment
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+            responseBox.classList.remove('hidden');
+            responseBox.innerHTML = "Menenun kata-kata indah untuk Anda... ✨";
+
+            const payload = {
+                contents: [{ parts: [{ text: query }] }],
+                systemInstruction: { 
+                    parts: [{ text: "Anda adalah asisten kreatif untuk Nadisya Fadhia, penari Jaipong dan desainer. Berikan jawaban yang ramah, puitis, dan berwawasan seni budaya Sunda. Gunakan bahasa Indonesia yang santun." }] 
+                }
+            };
+
+            // Implementasi fetch dengan retry (Exponential Backoff) sederhana
+            async function fetchWithRetry(attempt = 0) {
+                try {
+                    const response = await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) throw new Error('API Error');
+
+                    const data = await response.json();
+                    const aiText = data.candidates[0].content.parts[0].text;
+                    responseBox.innerHTML = `"${aiText}"`;
+                } catch (error) {
+                    if (attempt < 3) {
+                        setTimeout(() => fetchWithRetry(attempt + 1), Math.pow(2, attempt) * 1000);
+                    } else {
+                        responseBox.innerHTML = "Maaf, AI sedang beristirahat sebentar. Silakan coba lagi ya! 🌸";
+                    }
+                } finally {
+                    btn.disabled = false;
+                    btn.innerHTML = "Tanya";
+                }
+            }
+
+            fetchWithRetry();
+        }
+    </script>
+</body>
+</html>
